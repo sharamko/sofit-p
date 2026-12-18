@@ -1,0 +1,327 @@
+.hero {
+  background-color: #fff2e7;
+  position: relative;
+  &__subtitle {
+    margin-top: 23px;
+    margin-bottom: 57px;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 33.6px;
+    letter-spacing: 0.20000000298023224px;
+    text-align: left;
+    color: #745344;
+    & b {
+      font-weight: 500;
+      line-height: 31.2px;
+    }
+  }
+  &__content {
+    max-width: 814px;
+    margin-left: auto;
+    margin-right: 45px;
+    padding-top: 71px;
+    padding-bottom: 119px;
+    position: relative;
+  }
+  &__contentPhoto {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 23px;
+    & img {
+      width: 55px;
+      height: 55px;
+    }
+    & P {
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 20.88px;
+      color: #745344;
+      text-transform: uppercase;
+    }
+  }
+  &__leaves {
+    position: absolute;
+    top: 42px;
+    right: 34px;
+  }
+  &__list {
+    display: flex;
+    align-items: flex-start;
+    gap: 61px;
+    margin-bottom: 90px;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    & li {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      & p {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 21.6px;
+      }
+    }
+  }
+  &__buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    position: relative;
+    width: max-content;
+  }
+  &__button {
+    width: 241px;
+    height: 68px;
+    display: flex;
+    gap: 16px;
+    border-radius: 100px;
+    background-color: #e76723;
+    color: #fef7f4;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 25.2px;
+    outline: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    &Span {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #fdf0e9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    // &:hover {
+    //     color: #E76723;
+    // }
+    // &::before {
+    //     content: '';
+    //     position: absolute;
+    //     top: 0;
+    //     left: 0;
+    //     width: 0;
+    //     height: 100%;
+    //     background-color: #FDF0E9;
+    //     transition: width 0.4s ease;
+    //     z-index: 0;
+    // }
+
+    // &:hover::before {
+    //     width: 100%;
+    // }
+  }
+  &__button2 {
+    width: 241px;
+    height: 68px;
+    display: flex;
+    gap: 16px;
+    border-radius: 100px;
+    background-color: transparent;
+    color: #e76723;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 25.2px;
+    outline: none;
+    border: 1.5px solid #e76723;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    &Span {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #e76723;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+  }
+  &__arrow {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+    position: absolute;
+    right: -84px;
+    top: -15px;
+  }
+  &__decor {
+    position: absolute;
+    top: -19px;
+    left: 0;
+    z-index: 1;
+    & img {
+      height: 831px;
+      width: auto;
+    }
+  }
+  &__blur {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    & img {
+      width: 100%;
+      height: auto;
+    }
+  }
+  &__decorMob {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1330px) {
+  .hero {
+    &__decor {
+      & img {
+        height: 700px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1260px) {
+  .hero {
+    &__decor {
+      top: 40px;
+      & img {
+        height: 500px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1160px) {
+  .hero {
+    &__decor {
+      display: none;
+    }
+    &__leaves {
+      display: none;
+    }
+    &__content {
+      margin: 0;
+      margin-left: 20px;
+      padding-top: 44px;
+      max-width: 100%;
+    }
+    &__decorMob {
+      display: block;
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 968px) {
+  .hero {
+    &__decorMob {
+      display: none;
+    }
+  }
+}
+@media screen and (max-width: 854px) {
+  .hero {
+    &__decorMob {
+      display: none;
+    }
+  }
+}
+@media screen and (max-width: 710px) {
+  .hero {
+    &__decorMob {
+      display: block;
+      margin: 0 auto;
+      position: static;
+    }
+    &__contentPhoto {
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      & img {
+        width: 34px;
+        height: 34px;
+      }
+      & P {
+        font-size: 14px;
+        line-height: 16.1px;
+      }
+    }
+    &__content {
+      margin: 0 12px;
+      padding-bottom: 61px;
+    }
+    &__subtitle {
+      margin-top: 15px;
+      margin-bottom: 15px;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 25.2px;
+      letter-spacing: 0.086px;
+      text-align: center;
+      & b {
+        line-height: 23.4px;
+      }
+    }
+    &__list {
+      gap: 21px;
+      & li {
+        min-width: 247px;
+        gap: 8px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .hero__list {
+    margin-bottom: 30px;
+  }
+  .hero__arrow {
+    display: none;
+  }
+  .hero__buttons {
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+  }
+}
+@media screen and (max-width: 480px) {
+  .hero__button,
+  .hero__button2 {
+    width: 100%;
+    min-width: 100%;
+    height: 64px;
+  }
+  .hero__buttons {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 375px) {
+  .hero__decorMob {
+    width: 100%;
+    height: auto;
+  }
+}

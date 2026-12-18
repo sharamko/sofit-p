@@ -1,0 +1,21 @@
+.perfect {
+  &__wrap {
+    padding-top: 120px;
+  }
+  &__title {
+    margin: 0 auto 44px;
+    max-width: 516px;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .perfect {
+    &__wrap {
+      padding-top: 60px;
+    }
+    &__title {
+      margin: 0 auto 30px;
+    }
+  }
+}

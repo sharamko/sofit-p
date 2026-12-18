@@ -1,0 +1,273 @@
+.tariffs {
+  overflow: hidden;
+  &__wrap {
+    padding-top: 120px;
+    padding-bottom: 158px;
+    position: relative;
+  }
+  &__title {
+    font-size: 140px;
+    font-weight: 500;
+    line-height: 130.2px;
+    letter-spacing: -0.03em;
+    color: #745344;
+    white-space: nowrap;
+  }
+  &__subtitle {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 31.2px;
+    text-align: center;
+    max-width: 495px;
+    margin: 175px auto 44px;
+    position: relative;
+    & b {
+      font-weight: 700;
+    }
+  }
+  &__decor {
+    position: absolute;
+    top: 175px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  &__list {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    justify-content: center;
+  }
+  &__card {
+    max-width: 393px;
+    overflow: hidden;
+    border-top: none;
+    border-radius: 16px;
+    &:nth-child(1) {
+      border: 1px solid #d1c6c1;
+    }
+    &:nth-child(2) {
+      border: 1px solid #f8d2bd;
+      .tariffs__cardPrice {
+        background-color: #fef7f4;
+        &Save {
+          background-color: #fae1d3;
+        }
+      }
+    }
+
+    &:nth-child(2) .tariffs__cardTitle {
+      background-color: #e76723;
+      & h3 {
+        color: #fef7f4;
+      }
+      & div {
+        & p:nth-child(1) {
+          color: #fdf0e9;
+        }
+        & p:nth-child(2) {
+          color: #f8d2bd;
+        }
+      }
+    }
+    &Title {
+      background-color: #745344;
+      padding: 24px;
+      & h3 {
+        font-size: 32px;
+        font-weight: 500;
+        line-height: 41.6px;
+        color: #f7f5f5;
+      }
+      & div {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        & p:nth-child(1) {
+          color: #f0ecea;
+          font-size: 15px;
+          font-weight: 500;
+          line-height: 21.6px;
+        }
+        & p:nth-child(2) {
+          color: #d1c6c1;
+          font-size: 13px;
+          font-weight: 500;
+          line-height: 18.72px;
+        }
+      }
+    }
+    &Desc {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border-bottom: 1px solid #d1c6c1;
+      &Item {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        color: #745344;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 21px;
+
+        & svg {
+          flex-shrink: 0;
+        }
+        &Inactive {
+          color: #c1b3ac;
+          & svg {
+            flex-shrink: 0;
+            & path {
+              fill: #f5c2a7;
+            }
+          }
+        }
+      }
+    }
+    &:nth-child(2) .tariffs__cardDesc {
+      border-bottom: 1px solid #f8d2bd;
+    }
+    &Price {
+      padding: 24px;
+
+      &Save {
+        background-color: #f0ecea;
+        padding: 4px 16px 4px 4px;
+        border-radius: 300px;
+        color: #745344;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 21.6px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        width: max-content;
+        margin: 0 auto 16px;
+      }
+      &Box {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        justify-content: center;
+        margin-bottom: 24px;
+        &Desc {
+          font-size: 15px;
+          font-weight: 500;
+          line-height: 21.6px;
+          color: #a28d82;
+          & span {
+            text-decoration: line-through;
+          }
+        }
+        & p {
+          font-size: 44px;
+          font-weight: 500;
+          line-height: 40.92px;
+          letter-spacing: -0.02em;
+          color: #745344;
+
+          & b {
+            font-weight: 300;
+          }
+        }
+      }
+      &Btn {
+        width: 100%;
+        height: 54px;
+        background-color: transparent;
+        border: 1px solid #e76723;
+        border-radius: 100px;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 21.6px;
+        color: #e76723;
+        outline: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      &Spots {
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 18.72px;
+        text-align: center;
+        margin-top: 8px;
+        color: #745344;
+      }
+    }
+    &:nth-child(2) .tariffs__cardPriceBtn {
+      color: #fef7f4;
+      background-color: #e76723;
+    }
+  }
+  &__runText {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    top: 120px;
+    left: 0;
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 24px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .tariffs__title {
+    font-size: 90px;
+    line-height: 85.8px;
+    letter-spacing: -3%;
+  }
+  .tariffs__subtitle {
+    margin-top: 130px;
+  }
+  .tariffs__list {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .tariffs__card {
+    max-width: 100%;
+  }
+  .tariffs__wrap {
+    padding-bottom: 60px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .tariffs__title {
+    font-size: 60px;
+    line-height: 55.8px;
+    letter-spacing: -3%;
+  }
+  .tariffs__subtitle {
+    margin-top: 80px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 23.8px;
+  }
+  .tariffs__list {
+    padding: 0 12px;
+  }
+  .tariffs__card {
+    &Title {
+      & h3 {
+        font-size: 28px;
+        font-weight: 500;
+        line-height: 36.4px;
+      }
+    }
+    &Desc {
+      padding: 24px 20px;
+      &Item {
+        gap: 10px;
+      }
+    }
+  }
+  .tariffs__wrap {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .tariffs__runText {
+    top: 60px;
+  }
+}

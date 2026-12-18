@@ -1,0 +1,128 @@
+.what {
+  position: relative;
+
+  &__wrap {
+    padding: 120px 0;
+  }
+
+  &__title {
+    text-align: center;
+    margin: 0 auto 32px;
+  }
+  &__subtitle {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #745344;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 130%;
+    & b {
+      color: #687732;
+      font-weight: 500;
+    }
+  }
+  &__text {
+    text-align: center;
+    max-width: 565px;
+    color: #93796d;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 140%;
+    & b {
+      font-weight: 500;
+      color: #745344;
+    }
+  }
+
+  &__carousel {
+    height: 300vh;
+    position: relative;
+    &__content {
+      position: sticky;
+      top: 65px;
+      overflow: hidden;
+    }
+
+    &__slides {
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+
+    &__slide {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      min-width: 100%;
+      height: auto;
+      min-height: max-content;
+      position: relative;
+      &Img {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: -1;
+      }
+    }
+  }
+}
+
+.what__progressBar {
+  position: relative;
+  height: 4px;
+  background-color: #fdf0e9;
+  width: 45%;
+  overflow: hidden;
+
+  border-radius: 10px;
+  margin: 40px auto 0;
+}
+
+.what__progressFill {
+  height: 100%;
+  border-radius: 10px;
+  background-color: #e76723;
+  transform-origin: left;
+  scalex: 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .what {
+    &__carousel {
+      &__slideImg {
+        width: 90%;
+        height: auto;
+      }
+      &__content {
+        top: 150px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .what__carousel__slideImgPlate {
+    width: 90%;
+    height: auto;
+  }
+  .what__subtitle {
+    font-size: 28px;
+    line-height: 129%;
+    max-width: 80%;
+    & br {
+      display: none;
+    }
+  }
+  .what__text {
+    max-width: 80%;
+    & br {
+      display: none;
+    }
+  }
+  .what__wrap {
+    padding: 60px 0;
+  }
+}

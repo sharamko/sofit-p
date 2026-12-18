@@ -1,0 +1,99 @@
+.doc {
+    padding: 80px 0;
+    max-width: 985px;
+    margin: 0 auto;
+    h1 {
+        color: #745344;
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 93%;
+        letter-spacing: -0.64px;
+        margin-bottom: 14px;
+        text-transform: none;
+    }
+    &__date {
+        color: #836659;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 144%;
+    }
+    &__content {
+        margin: 40px 0 0;
+    }
+    p {
+        color: #836659;
+        font-size: 17px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 140%; 
+        & b {
+            font-weight: 600;
+        }
+        &:has(> a) {
+            margin: 16px 0;
+        }
+    }
+    h2, h3 {
+        color:  #745344;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 130%;
+        margin-top: 40px;
+        margin-bottom: 16px;
+    }
+    a {
+        color: #836659;
+        font-size: 17px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 140%;
+        transition: all 0.3s ease;
+        &:hover {
+            color: #E76723;
+        }
+    }
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin: 16px 0;
+        & li {
+            position: relative;
+            padding-left: 18px;
+            color:  #836659;
+            font-size: 17px;
+            font-weight: 500;
+            line-height: 140%; 
+            & strong {
+                font-weight: 500;
+            }
+            &::before {
+                content: "";
+                position: absolute;
+                top: 6px;
+                left: 0px;
+                width: 8px;
+                height: 8px;
+                border-radius: 2px;
+                background-color: #EC864F;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .doc {
+        padding-left: 16px;
+        padding-right: 16px;
+
+    }
+}
+@media screen and (max-width: 768px) {
+    .doc {
+        padding: 33px 16px 60px;
+        h1 {
+            font-size: 28px;
+        }
+    }
+}

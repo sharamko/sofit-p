@@ -1,0 +1,200 @@
+.achieve {
+  &__title {
+    max-width: 634px;
+    text-align: center;
+    margin: 0 auto 44px;
+  }
+  &__wrap {
+    padding-top: 120px;
+  }
+  &__list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    padding-bottom: 5px;
+
+    &Item {
+      width: 25%;
+      min-width: 310px;
+      padding: 24px;
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      border-left: none;
+      min-height: 531px;
+      position: relative;
+      overflow: hidden;
+
+      &:nth-child(1) {
+        border-radius: 0 16px 16px 0;
+      }
+      &:nth-child(4) {
+        border-radius: 16px 0 0 16px;
+        border-right: none;
+      }
+      &Number {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background-color: #fdf0e9;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 21.6px;
+        margin-bottom: 24px;
+        color: #745344;
+        position: relative;
+        z-index: 2;
+      }
+      &Title {
+        margin-bottom: 16px;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 31.2px;
+        color: #f0f1eb;
+        position: relative;
+        z-index: 2;
+      }
+      &Text {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 21.6px;
+        color: #f7f5f5;
+        position: relative;
+        z-index: 2;
+      }
+      &:nth-child(even) .achieve__bg {
+        display: none;
+      }
+      &:nth-child(odd) .achieve__bg {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        z-index: 1;
+        background: linear-gradient(
+          180deg,
+          #745344 0%,
+          rgba(233, 119, 57, 0) 100%
+        );
+      }
+      &:nth-child(odd) .achieve__listItemNumber {
+        background-color: #fdf0e9;
+        color: #745344;
+      }
+      &:nth-child(odd) .achieve__listItemTitle {
+        color: #f0f1eb;
+      }
+      &:nth-child(odd) .achieve__listItemText {
+        color: #f7f5f5;
+      }
+
+      &:nth-child(even) {
+        background-color: #fff2e7;
+      }
+      &:nth-child(even) .achieve__listItemNumber {
+        color: #fdf0e9;
+        background-color: #745344;
+      }
+      &:nth-child(even) .achieve__listItemTitle {
+        color: #745344;
+      }
+      &:nth-child(even) .achieve__listItemText {
+        color: #836659;
+      }
+    }
+  }
+  &__words {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 64px;
+    & p {
+      padding: 8px 16px;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 21.6px;
+      background-color: #f1a47b;
+      border-radius: 100px;
+      display: inline-block;
+      width: max-content;
+      &:nth-child(1) {
+        margin-left: auto;
+        margin-right: 34px;
+      }
+      &:nth-child(2) {
+        margin-left: 10px;
+      }
+      &:nth-child(3) {
+        margin-left: 46px;
+      }
+    }
+  }
+  &__bgImg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  &__cardImg {
+    position: absolute;
+    left: 47px;
+    bottom: -33px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .achieve {
+    &__wrap {
+      padding-top: 60px;
+    }
+    &__title {
+      margin-bottom: 30px;
+      max-width: 334px;
+      & br {
+        display: none;
+      }
+    }
+    &__list {
+      &Item {
+        min-height: 474px;
+      }
+    }
+    &__words {
+      margin-top: 24px;
+    }
+    &__cardImg {
+      position: absolute;
+      left: 88px;
+      bottom: -18px;
+      width: 250px;
+      height: auto;
+    }
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .achieve {
+    &__list {
+      &::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: #e76723;
+        border-radius: 4px;
+      }
+    }
+  }
+}

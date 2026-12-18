@@ -1,0 +1,119 @@
+.faq {
+  background-color: #f7f5f5;
+  &__wrap {
+    padding: 120px 0;
+  }
+  &__title {
+    margin: 0 auto 44px;
+    text-align: center;
+  }
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+    &Item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 32px;
+      padding: 28px;
+      border: 1px solid #f0ecea;
+      background-color: #fff;
+      width: 50%;
+      &:nth-child(odd) {
+        border-radius: 0px 16px 16px 0px;
+        border-left: none;
+      }
+      &:nth-child(even) {
+        border-radius: 16px 0px 0px 16px;
+        border-right: none;
+      }
+      &Title {
+        color: #745344;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 130%;
+        margin-bottom: 20px;
+      }
+      &Text {
+        color: #836659;
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 144%;
+        max-width: 573px;
+      }
+      &ImageBox {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      &Image {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        &Link {
+          display: flex;
+          gap: 5px;
+          align-items: center;
+          color: #e76723;
+          font-size: 15px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 144%;
+          border: none;
+          outline: none;
+          background-color: transparent;
+          transition: all 0.3s ease;
+          cursor: pointer;
+
+          &:hover svg {
+            transform: scale(1.1);
+            transition: all 0.3s ease;
+          }
+        }
+      }
+    }
+  }
+  &__btn {
+    color: #e76723;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 144%;
+    display: flex;
+    padding: 19px 36px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+    border: 1px solid #e76723;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .faq {
+    &__wrap {
+      padding: 60px 0;
+    }
+    &__title {
+      margin: 0 auto 32px;
+    }
+    &__list {
+      margin-bottom: 32px;
+      padding: 0 12px;
+      &Item {
+        padding: 20px;
+        width: 100%;
+        &:nth-child(odd) {
+          border-radius: 16px;
+          border: 1px solid #f0ecea;
+        }
+        &:nth-child(even) {
+          border-radius: 16px;
+          border: 1px solid #f0ecea;
+        }
+      }
+    }
+  }
+}
